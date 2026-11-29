@@ -1,13 +1,13 @@
 {
- "ts": "2026-11-28T18:52:33.534267+00:00",
+ "ts": "2026-11-29T00:31:54.581572+00:00",
  "mode": "swing",
  "symbols": 15,
  "equity": 10000.0,
  "open_trades": 0,
- "setups_total": 1365,
- "setups_resolved": 1319,
- "setup_brier": 0.22695011767051335,
- "setup_base_brier": 0.22355369501902844,
+ "setups_total": 1370,
+ "setups_resolved": 1320,
+ "setup_brier": 0.22706637661996062,
+ "setup_base_brier": 0.22371671258034895,
  "buy_signals_resolved": 0,
  "buy_win_rate": null,
  "scorecard": {
@@ -142,32 +142,32 @@
   "BTC-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2026-11-28 17:00:00+00:00"
+   "new": 7,
+   "last": "2026-11-28 23:00:00+00:00"
   },
   "ETH-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2026-11-28 17:00:00+00:00"
+   "new": 7,
+   "last": "2026-11-28 23:00:00+00:00"
   },
   "SOL-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2026-11-28 17:00:00+00:00"
+   "new": 7,
+   "last": "2026-11-28 23:00:00+00:00"
   },
   "XRP-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2026-11-28 17:00:00+00:00"
+   "new": 7,
+   "last": "2026-11-28 23:00:00+00:00"
   },
   "DOGE-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2026-11-28 17:00:00+00:00"
+   "new": 7,
+   "last": "2026-11-28 23:00:00+00:00"
   },
   "SPY": {
    "ok": true,
