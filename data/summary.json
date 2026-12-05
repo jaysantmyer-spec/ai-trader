@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-05T07:32:33.645355+00:00",
+ "ts": "2026-12-05T17:07:04.310867+00:00",
  "mode": "swing",
  "symbols": 15,
  "equity": 10000.0,
  "open_trades": 0,
- "setups_total": 1490,
- "setups_resolved": 1462,
- "setup_brier": 0.2256830789847743,
- "setup_base_brier": 0.221457029985347,
+ "setups_total": 1495,
+ "setups_resolved": 1471,
+ "setup_brier": 0.22527033422233914,
+ "setup_base_brier": 0.22076853151409925,
  "buy_signals_resolved": 0,
  "buy_win_rate": null,
  "scorecard": {
@@ -142,32 +142,32 @@
   "BTC-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2026-12-05 06:00:00+00:00"
+   "new": 11,
+   "last": "2026-12-05 16:00:00+00:00"
   },
   "ETH-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2026-12-05 06:00:00+00:00"
+   "new": 11,
+   "last": "2026-12-05 16:00:00+00:00"
   },
   "SOL-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2026-12-05 06:00:00+00:00"
+   "new": 11,
+   "last": "2026-12-05 16:00:00+00:00"
   },
   "XRP-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2026-12-05 06:00:00+00:00"
+   "new": 11,
+   "last": "2026-12-05 16:00:00+00:00"
   },
   "DOGE-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2026-12-05 06:00:00+00:00"
+   "new": 11,
+   "last": "2026-12-05 16:00:00+00:00"
   },
   "SPY": {
    "ok": true,
@@ -231,7 +231,7 @@
   }
  },
  "state": {
-  "last_train": "2026-12-04T16:55:49.677010+00:00",
+  "last_train": "2026-12-05T17:07:04.310867+00:00",
   "champion_since": "2026-11-25T22:27:41.607874+00:00",
   "promotions": [
    {
@@ -517,8 +517,15 @@
     "champion_brier": 0.2153501520118768,
     "challenger_brier": 0.21631525714034808,
     "why": "champion kept"
+   },
+   {
+    "at": "2026-12-05T17:07:04.310867+00:00",
+    "n": 400,
+    "champion_brier": 0.21328822817387802,
+    "challenger_brier": 0.21479252469551532,
+    "why": "champion kept"
    }
   ],
-  "judged_challenger": "2026-12-04T16:58:25.041224+00:00"
+  "judged_challenger": "2026-12-05T17:09:49.254357+00:00"
  }
 }
