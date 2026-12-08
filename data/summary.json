@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-07T21:47:32.089518+00:00",
+ "ts": "2026-12-08T07:38:00.996308+00:00",
  "mode": "swing",
  "symbols": 15,
  "equity": 10000.0,
  "open_trades": 0,
- "setups_total": 1535,
- "setups_resolved": 1495,
- "setup_brier": 0.22615752376966497,
- "setup_base_brier": 0.2225925884497936,
+ "setups_total": 1540,
+ "setups_resolved": 1497,
+ "setup_brier": 0.22602915848222677,
+ "setup_base_brier": 0.2224444435519893,
  "buy_signals_resolved": 0,
  "buy_win_rate": null,
  "scorecard": {
@@ -142,32 +142,32 @@
   "BTC-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 15,
-   "last": "2026-12-07 20:00:00+00:00"
+   "new": 11,
+   "last": "2026-12-08 06:00:00+00:00"
   },
   "ETH-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 15,
-   "last": "2026-12-07 20:00:00+00:00"
+   "new": 11,
+   "last": "2026-12-08 06:00:00+00:00"
   },
   "SOL-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 15,
-   "last": "2026-12-07 20:00:00+00:00"
+   "new": 11,
+   "last": "2026-12-08 06:00:00+00:00"
   },
   "XRP-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 15,
-   "last": "2026-12-07 20:00:00+00:00"
+   "new": 11,
+   "last": "2026-12-08 06:00:00+00:00"
   },
   "DOGE-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 15,
-   "last": "2026-12-07 20:00:00+00:00"
+   "new": 11,
+   "last": "2026-12-08 06:00:00+00:00"
   },
   "SPY": {
    "ok": true,
@@ -231,7 +231,7 @@
   }
  },
  "state": {
-  "last_train": "2026-12-06T23:16:35.671494+00:00",
+  "last_train": "2026-12-08T07:38:00.996308+00:00",
   "champion_since": "2026-11-25T22:27:41.607874+00:00",
   "promotions": [
    {
@@ -531,8 +531,15 @@
     "champion_brier": 0.21659503812672057,
     "challenger_brier": 0.21763329074270804,
     "why": "champion kept"
+   },
+   {
+    "at": "2026-12-08T07:38:00.996308+00:00",
+    "n": 400,
+    "champion_brier": 0.22175286775343062,
+    "challenger_brier": 0.22037695892514933,
+    "why": "champion kept"
    }
   ],
-  "judged_challenger": "2026-12-06T23:19:29.227711+00:00"
+  "judged_challenger": "2026-12-08T07:40:14.664636+00:00"
  }
 }
