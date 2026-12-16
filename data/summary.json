@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-16T01:03:37.821305+00:00",
+ "ts": "2026-12-16T12:19:05.556892+00:00",
  "mode": "swing",
  "symbols": 15,
  "equity": 10000.0,
  "open_trades": 0,
- "setups_total": 1690,
- "setups_resolved": 1667,
- "setup_brier": 0.22718201619372969,
- "setup_base_brier": 0.22425005100959416,
+ "setups_total": 1695,
+ "setups_resolved": 1672,
+ "setup_brier": 0.22698892389667,
+ "setup_base_brier": 0.2239231588104668,
  "buy_signals_resolved": 0,
  "buy_win_rate": null,
  "scorecard": {
@@ -142,32 +142,32 @@
   "BTC-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 22,
-   "last": "2026-12-16 00:00:00+00:00"
+   "new": 12,
+   "last": "2026-12-16 11:00:00+00:00"
   },
   "ETH-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 22,
-   "last": "2026-12-16 00:00:00+00:00"
+   "new": 12,
+   "last": "2026-12-16 11:00:00+00:00"
   },
   "SOL-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 22,
-   "last": "2026-12-16 00:00:00+00:00"
+   "new": 12,
+   "last": "2026-12-16 11:00:00+00:00"
   },
   "XRP-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 22,
-   "last": "2026-12-16 00:00:00+00:00"
+   "new": 12,
+   "last": "2026-12-16 11:00:00+00:00"
   },
   "DOGE-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 22,
-   "last": "2026-12-16 00:00:00+00:00"
+   "new": 12,
+   "last": "2026-12-16 11:00:00+00:00"
   },
   "SPY": {
    "ok": true,
@@ -231,7 +231,7 @@
   }
  },
  "state": {
-  "last_train": "2026-12-15T04:58:24.794287+00:00",
+  "last_train": "2026-12-16T12:19:05.556892+00:00",
   "champion_since": "2026-11-25T22:27:41.607874+00:00",
   "promotions": [
    {
@@ -573,8 +573,15 @@
     "champion_brier": 0.22598078283719844,
     "challenger_brier": 0.22202255714780947,
     "why": "champion kept"
+   },
+   {
+    "at": "2026-12-16T12:19:05.556892+00:00",
+    "n": 400,
+    "champion_brier": 0.22626680930075552,
+    "challenger_brier": 0.22284236210266165,
+    "why": "champion kept"
    }
   ],
-  "judged_challenger": "2026-12-15T05:00:47.555758+00:00"
+  "judged_challenger": "2026-12-16T12:21:01.846094+00:00"
  }
 }
