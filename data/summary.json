@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-25T03:00:41.333372+00:00",
+ "ts": "2026-12-25T10:18:13.420801+00:00",
  "mode": "swing",
  "symbols": 15,
  "equity": 10000.0,
  "open_trades": 0,
- "setups_total": 1990,
- "setups_resolved": 1942,
- "setup_brier": 0.23191787270848452,
- "setup_base_brier": 0.2306701235945403,
+ "setups_total": 1995,
+ "setups_resolved": 1944,
+ "setup_brier": 0.23206984508445713,
+ "setup_base_brier": 0.2308525017358465,
  "buy_signals_resolved": 0,
  "buy_win_rate": null,
  "scorecard": {
@@ -135,32 +135,32 @@
   "BTC-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 6,
-   "last": "2026-12-25 02:00:00+00:00"
+   "new": 8,
+   "last": "2026-12-25 09:00:00+00:00"
   },
   "ETH-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 6,
-   "last": "2026-12-25 02:00:00+00:00"
+   "new": 8,
+   "last": "2026-12-25 09:00:00+00:00"
   },
   "SOL-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 6,
-   "last": "2026-12-25 02:00:00+00:00"
+   "new": 8,
+   "last": "2026-12-25 09:00:00+00:00"
   },
   "XRP-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 6,
-   "last": "2026-12-25 02:00:00+00:00"
+   "new": 8,
+   "last": "2026-12-25 09:00:00+00:00"
   },
   "DOGE-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 6,
-   "last": "2026-12-25 02:00:00+00:00"
+   "new": 8,
+   "last": "2026-12-25 09:00:00+00:00"
   },
   "SPY": {
    "ok": true,
@@ -224,7 +224,7 @@
   }
  },
  "state": {
-  "last_train": "2026-12-24T10:09:01.447431+00:00",
+  "last_train": "2026-12-25T10:18:13.420801+00:00",
   "champion_since": "2026-12-17T16:28:54.261619+00:00",
   "promotions": [
    {
@@ -622,8 +622,15 @@
     "champion_brier": 0.23981292635151075,
     "challenger_brier": 0.2385603412192174,
     "why": "champion kept"
+   },
+   {
+    "at": "2026-12-25T10:18:13.420801+00:00",
+    "n": 400,
+    "champion_brier": 0.2503845019393086,
+    "challenger_brier": 0.24802942249754992,
+    "why": "champion kept"
    }
   ],
-  "judged_challenger": "2026-12-24T10:10:39.831301+00:00"
+  "judged_challenger": "2026-12-25T10:20:56.777513+00:00"
  }
 }
