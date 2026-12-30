@@ -1,5 +1,5 @@
 {
- "last_train": "2026-12-29T01:01:43.828739+00:00",
+ "last_train": "2026-12-30T06:03:59.319029+00:00",
  "champion_since": "2026-12-17T16:28:54.261619+00:00",
  "promotions": [
   {
@@ -425,7 +425,14 @@
    "champion_brier": 0.2333667986744831,
    "challenger_brier": 0.23015808524956957,
    "why": "champion kept"
+  },
+  {
+   "at": "2026-12-30T06:03:59.319029+00:00",
+   "n": 400,
+   "champion_brier": 0.23427130953822625,
+   "challenger_brier": 0.2321549956093116,
+   "why": "champion kept"
   }
  ],
- "judged_challenger": "2026-12-29T01:04:59.702472+00:00"
+ "judged_challenger": "2026-12-30T06:06:06.919530+00:00"
 }
