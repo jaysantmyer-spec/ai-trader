@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-31T02:32:33.017588+00:00",
+ "ts": "2026-12-31T10:38:14.569313+00:00",
  "mode": "swing",
  "symbols": 15,
  "equity": 10000.0,
  "open_trades": 0,
- "setups_total": 2150,
- "setups_resolved": 2125,
- "setup_brier": 0.22986027516801774,
- "setup_base_brier": 0.22795648442906571,
+ "setups_total": 2155,
+ "setups_resolved": 2127,
+ "setup_brier": 0.2299858349373512,
+ "setup_base_brier": 0.22813717292323002,
  "buy_signals_resolved": 0,
  "buy_win_rate": null,
  "scorecard": {
@@ -135,32 +135,32 @@
   "BTC-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 6,
-   "last": "2026-12-31 01:00:00+00:00"
+   "new": 9,
+   "last": "2026-12-31 09:00:00+00:00"
   },
   "ETH-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 6,
-   "last": "2026-12-31 01:00:00+00:00"
+   "new": 9,
+   "last": "2026-12-31 09:00:00+00:00"
   },
   "SOL-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 6,
-   "last": "2026-12-31 01:00:00+00:00"
+   "new": 9,
+   "last": "2026-12-31 09:00:00+00:00"
   },
   "XRP-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 6,
-   "last": "2026-12-31 01:00:00+00:00"
+   "new": 9,
+   "last": "2026-12-31 09:00:00+00:00"
   },
   "DOGE-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 6,
-   "last": "2026-12-31 01:00:00+00:00"
+   "new": 9,
+   "last": "2026-12-31 09:00:00+00:00"
   },
   "SPY": {
    "ok": true,
@@ -224,8 +224,8 @@
   }
  },
  "state": {
-  "last_train": "2026-12-30T06:03:59.319029+00:00",
-  "champion_since": "2026-12-17T16:28:54.261619+00:00",
+  "last_train": "2026-12-31T10:38:14.569313+00:00",
+  "champion_since": "2026-12-31T10:38:14.569313+00:00",
   "promotions": [
    {
     "at": "2026-10-22T15:23:37.042858+00:00",
@@ -657,8 +657,15 @@
     "champion_brier": 0.23427130953822625,
     "challenger_brier": 0.2321549956093116,
     "why": "champion kept"
+   },
+   {
+    "at": "2026-12-31T10:38:14.569313+00:00",
+    "n": 400,
+    "champion_brier": 0.23584015278494555,
+    "challenger_brier": 0.23084969901969232,
+    "why": "challenger promoted"
    }
   ],
-  "judged_challenger": "2026-12-30T06:06:06.919530+00:00"
+  "judged_challenger": "2026-12-31T10:40:22.418169+00:00"
  }
 }
