@@ -1,13 +1,13 @@
 {
- "ts": "2027-01-01T08:06:37.506487+00:00",
+ "ts": "2027-01-01T16:38:20.857036+00:00",
  "mode": "swing",
  "symbols": 15,
  "equity": 10000.0,
  "open_trades": 0,
- "setups_total": 2190,
- "setups_resolved": 2156,
- "setup_brier": 0.22959504512764675,
- "setup_base_brier": 0.22769438353853938,
+ "setups_total": 2195,
+ "setups_resolved": 2157,
+ "setup_brier": 0.2295615450772916,
+ "setup_base_brier": 0.22764579919955283,
  "buy_signals_resolved": 0,
  "buy_win_rate": null,
  "scorecard": {
@@ -136,31 +136,31 @@
    "ok": true,
    "bars": 17520,
    "new": 9,
-   "last": "2027-01-01 07:00:00+00:00"
+   "last": "2027-01-01 15:00:00+00:00"
   },
   "ETH-USD": {
    "ok": true,
    "bars": 17520,
    "new": 9,
-   "last": "2027-01-01 07:00:00+00:00"
+   "last": "2027-01-01 15:00:00+00:00"
   },
   "SOL-USD": {
    "ok": true,
    "bars": 17520,
    "new": 9,
-   "last": "2027-01-01 07:00:00+00:00"
+   "last": "2027-01-01 15:00:00+00:00"
   },
   "XRP-USD": {
    "ok": true,
    "bars": 17520,
    "new": 9,
-   "last": "2027-01-01 07:00:00+00:00"
+   "last": "2027-01-01 15:00:00+00:00"
   },
   "DOGE-USD": {
    "ok": true,
    "bars": 17520,
    "new": 9,
-   "last": "2027-01-01 07:00:00+00:00"
+   "last": "2027-01-01 15:00:00+00:00"
   },
   "SPY": {
    "ok": true,
@@ -224,7 +224,7 @@
   }
  },
  "state": {
-  "last_train": "2026-12-31T10:38:14.569313+00:00",
+  "last_train": "2027-01-01T16:38:20.857036+00:00",
   "champion_since": "2026-12-31T10:38:14.569313+00:00",
   "promotions": [
    {
@@ -664,8 +664,15 @@
     "champion_brier": 0.23584015278494555,
     "challenger_brier": 0.23084969901969232,
     "why": "challenger promoted"
+   },
+   {
+    "at": "2027-01-01T16:38:20.857036+00:00",
+    "n": 400,
+    "champion_brier": 0.2204858590174274,
+    "challenger_brier": 0.22005698930321166,
+    "why": "champion kept"
    }
   ],
-  "judged_challenger": "2026-12-31T10:40:22.418169+00:00"
+  "judged_challenger": "2027-01-01T16:40:19.393293+00:00"
  }
 }
