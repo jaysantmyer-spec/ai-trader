@@ -1,13 +1,13 @@
 {
- "ts": "2027-01-02T11:21:18.171143+00:00",
+ "ts": "2027-01-02T18:16:09.895952+00:00",
  "mode": "swing",
  "symbols": 15,
  "equity": 10000.0,
  "open_trades": 0,
- "setups_total": 2210,
- "setups_resolved": 2179,
- "setup_brier": 0.22875500659643466,
- "setup_base_brier": 0.22657512856354867,
+ "setups_total": 2215,
+ "setups_resolved": 2190,
+ "setup_brier": 0.22831563469309182,
+ "setup_base_brier": 0.22603865640833176,
  "buy_signals_resolved": 0,
  "buy_win_rate": null,
  "scorecard": {
@@ -135,32 +135,32 @@
   "BTC-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2027-01-02 10:00:00+00:00"
+   "new": 8,
+   "last": "2027-01-02 17:00:00+00:00"
   },
   "ETH-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2027-01-02 10:00:00+00:00"
+   "new": 8,
+   "last": "2027-01-02 17:00:00+00:00"
   },
   "SOL-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2027-01-02 10:00:00+00:00"
+   "new": 8,
+   "last": "2027-01-02 17:00:00+00:00"
   },
   "XRP-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2027-01-02 10:00:00+00:00"
+   "new": 8,
+   "last": "2027-01-02 17:00:00+00:00"
   },
   "DOGE-USD": {
    "ok": true,
    "bars": 17520,
-   "new": 9,
-   "last": "2027-01-02 10:00:00+00:00"
+   "new": 8,
+   "last": "2027-01-02 17:00:00+00:00"
   },
   "SPY": {
    "ok": true,
@@ -224,7 +224,7 @@
   }
  },
  "state": {
-  "last_train": "2027-01-01T16:38:20.857036+00:00",
+  "last_train": "2027-01-02T18:16:09.895952+00:00",
   "champion_since": "2026-12-31T10:38:14.569313+00:00",
   "promotions": [
    {
@@ -671,8 +671,15 @@
     "champion_brier": 0.2204858590174274,
     "challenger_brier": 0.22005698930321166,
     "why": "champion kept"
+   },
+   {
+    "at": "2027-01-02T18:16:09.895952+00:00",
+    "n": 400,
+    "champion_brier": 0.21100052227556756,
+    "challenger_brier": 0.21117338443829925,
+    "why": "champion kept"
    }
   ],
-  "judged_challenger": "2027-01-01T16:40:19.393293+00:00"
+  "judged_challenger": "2027-01-02T18:19:06.708162+00:00"
  }
 }
